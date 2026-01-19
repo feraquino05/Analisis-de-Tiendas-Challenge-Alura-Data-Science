@@ -76,7 +76,7 @@ Este análisis combina datos, visualizaciones y métricas para ofrecer una visi�
 
 Clona el repositorio:
 
-git clone https://github.com/feraquino05/Analisis_Tiendas_Alura.git
+git clone https://github.com/feraquino05/Analisis_de_Tiendas_Challenge_Alura_Data_Science.git
 
 
 Abre el notebook en Google Colab o Jupyter Notebook:
